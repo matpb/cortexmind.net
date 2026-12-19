@@ -1,5 +1,13 @@
 [
   {
+    "tag_name": "v5.1.0",
+    "name": "CortexMind v5.1.0",
+    "published_at": "2026-12-19T14:33:13Z",
+    "html_url": "https://github.com/matpb/cortexmind.net/releases/tag/v5.1.0",
+    "body": "## CortexMind 5.1.0\n\n**Your memory, backed up for you.** Turn on automatic backups in Settings > Backup, pick a folder such as an external drive, and CortexMind saves a copy every day at the hour you choose. It keeps the last seven days plus one copy a week for four weeks, and tells you when a backup could not be saved. Add a password if you want the files protected.\n\n**Move to a new computer with one file.** Export a backup puts your memories, settings, license key and CortexMind password in a single file. Restore from a backup brings them back on any Mac, Windows or Linux computer, and keeps a safety copy of what was there before.\n\nFull changelog: https://cortexmind.net/changelog\n\nSigned updater artifacts are attached. Existing installs update automatically.\n",
+    "prerelease": false
+  },
+  {
     "tag_name": "v5.0.1",
     "name": "CortexMind v5.0.1",
     "published_at": "2026-11-25T02:33:53Z",

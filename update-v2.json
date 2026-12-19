@@ -1,19 +1,19 @@
 {
-  "version": "5.0.1",
-  "notes": "See https://github.com/matpb/cortexmind.net/releases/tag/v5.0.1 for full release notes.",
-  "pub_date": "2026-11-25T02:33:46Z",
+  "version": "5.1.0",
+  "notes": "See https://github.com/matpb/cortexmind.net/releases/tag/v5.1.0 for full release notes.",
+  "pub_date": "2026-12-19T14:32:52Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM2g0TWs2Znl6NkdURDJTTGsrMEtwWC9tM09rejdlZUZKMDVVbFFaTm1TNVV3anBHVjhLcVdHS1luZkYyMmlWbkJkZHliamZGYjAvdjRRMVQyMUNkV2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTc0MDIwCWZpbGU6Q29ydGV4TWluZC5BcHBJbWFnZQpQM3BtWXFYREQ5YkkwVGNKRThhN2VTbDVtUFJqMDk5NzRDVU9McjBMalNIOEVKVHVXZm5oMnFsViswbXFmYm12b3dOTEdUOEQwRkdOcXFCZGJGaTFBdz09Cg==",
-      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.0.1/CortexMind.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM2hBd3Ayb0xpa1lqdHZuc253TWdGeWJrbnlYa2NGeEZqZVRDNDJzeDBmN05qODlDWVNZektySGhIdDN4ajhXRExFUnhqTE9MWCs5cDNGNWpDQVZRTkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNzY3CWZpbGU6Q29ydGV4TWluZC5BcHBJbWFnZQpkNWZzMzF6S3luZkJzWnVDaG03OHhuWE1zTGtsNFUzYmRLWGJBNGhrb1drNWtSNVpsZkYxNXlHcndLK2tFZ3pveHVsenF3aWczaldyL0psWkhGWmFBQT09Cg==",
+      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.1.0/CortexMind.AppImage"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM2tvdVN4M1dva2pxMjB1NE80N3UxWTFNenM2VFRSRkU1eUlsM3lVVlV3Sk10YkwxTTFGbDZhYTcxTkVvNTEwNTVFYWxCMjN5VjlsdkVoOWtjOFowM3dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTc0MDIzCWZpbGU6Q29ydGV4TWluZC5hcHAudGFyLmd6CkJzTlpLaEUzNEdQRnF0WlB3UThRbTBxT1RYbmhSN0ZmcThyTS9ZTFlUTUpyTlA5eGJnWDVBVVZBRjhNUzR4aWNHTENPQlFzV2tPM0FMV3pZZzljOUNBPT0K",
-      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.0.1/CortexMind.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM3JYU2RGSFlIcDk3VzltUWhMdk8zVFRyenppY3lleVZjUC9VSUdkaC9hdU56R1lrTnZKR2Z0TUl3N0x1UTJUSFhWbUJsQy8rU1IvQWJEeEZoRFJHRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNzcwCWZpbGU6Q29ydGV4TWluZC5hcHAudGFyLmd6CkMray80SW9nU3BQYUlMZVlDL3U0VEo5STRwMmo4eFJwUFJmdG53WGtoVmd2MTdVUDluVzNMbmphQk9xTWY1M0gybTU2cGlQVFdveUZCbG9vaDVQYkN3PT0K",
+      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.1.0/CortexMind.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM3B5emc2TG1YMVkwZVFsQ21URko5OXRrTEtveWlHcW1jM0M1Ym1mYXcwUnFlcmptcHM5ZEVYaFhlZHRPWk5KMjJOcWM4YnRpanVvMGovQ2hmNHdPNFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTc0MDI1CWZpbGU6Q29ydGV4TWluZF81LjAuMV94NjQtc2V0dXAuZXhlCnhTVW1JUFluSnJEMXpjNlBROFh3cmVUdWZHeCtKamQvRVNSdFNxeFJtQzA2ZTFKekVsRjdDWTlHT3o0ZjBsZ3NLMUVuSDhyeXRaQ1d6R2t6QUtiQ0N3PT0K",
-      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.0.1/CortexMind_5.0.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSeXMzU2Y2cUFyM3FEb0xaNGo0S1FrL3FLc2F2ZlhWQlNJN0hmWlJVQkNhWFlIcWVaYVFCZytWTzFLTk5NSW1ZUE5ZYWtlY2pYSVFBenU2WnBKaEorWDBWVDlBaXh2QWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjkwNzcxCWZpbGU6Q29ydGV4TWluZF81LjEuMF94NjQtc2V0dXAuZXhlCnpEbDYzMnlZQm4zTUg0R1B5Sno4RlQ4emduM2V4NEtibDJPUVVvUy9PZWlWQ0pKQ3hsTjJxbUI3bXdHcVpTRTBzd0MwR0ZFNVJ4QXp4VDc2b2lKeENBPT0K",
+      "url": "https://github.com/matpb/cortexmind.net/releases/download/v5.1.0/CortexMind_5.1.0_x64-setup.exe"
     }
   }
 }
