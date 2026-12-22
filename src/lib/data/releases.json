@@ -1,5 +1,13 @@
 [
   {
+    "tag_name": "v5.2.0",
+    "name": "CortexMind v5.2.0",
+    "published_at": "2026-12-22T19:53:30Z",
+    "html_url": "https://github.com/matpb/cortexmind.net/releases/tag/v5.2.0",
+    "body": "## CortexMind 5.2.0\n\n**Write a memory yourself.** The dashboard has a New memory button: give it a title, write the text, save. It becomes searchable by all your AIs in about a minute. Tags, type, importance, domain and confidence are there under More options when you want them.\n\n**You decide what every AI always knows.** A preference or convention with an importance of 8 or more is a standing rule, read by your AIs at the start of every conversation. CortexMind now asks you before one is created or brought back, and shows how many you have next to the recommended limit.\n\n**Facts filed where they belong.** Your AI can save a fact under a domain such as work or family, and CortexMind keeps it there.\n\nFull changelog: https://cortexmind.net/changelog\n\nSigned updater artifacts are attached. Existing installs update automatically.\n",
+    "prerelease": false
+  },
+  {
     "tag_name": "v5.1.0",
     "name": "CortexMind v5.1.0",
     "published_at": "2026-12-19T14:33:13Z",
