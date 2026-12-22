@@ -265,7 +265,7 @@
   "changelog.meta.page_title": "Changelog · CortexMind",
   "changelog.meta.description": "Every CortexMind release, newest first.",
   "changelog.title": "Changelog",
-  "changelog.lead": "Every release, newest first. The app updates itself; this is what changed.",
+  "changelog.lead": "Every release, newest first. CortexMind offers each update when it starts; this is what changed.",
   "changelog.current": "Current version",
   "changelog.released": "Released {date}",
   "changelog.downloads": "Downloads",

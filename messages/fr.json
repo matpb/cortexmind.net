@@ -265,7 +265,7 @@
   "changelog.meta.page_title": "Nouveautés · CortexMind",
   "changelog.meta.description": "Toutes les versions de CortexMind, de la plus récente à la plus ancienne.",
   "changelog.title": "Nouveautés",
-  "changelog.lead": "Toutes les versions, de la plus récente à la plus ancienne. L’application se met à jour toute seule ; voici ce qui a changé.",
+  "changelog.lead": "Toutes les versions, de la plus récente à la plus ancienne. CortexMind vous propose chaque mise à jour à son démarrage ; voici ce qui a changé.",
   "changelog.current": "Version actuelle",
   "changelog.released": "Publiée le {date}",
   "changelog.downloads": "Téléchargements",
