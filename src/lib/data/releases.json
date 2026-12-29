@@ -1,5 +1,13 @@
 [
   {
+    "tag_name": "v5.2.1",
+    "name": "CortexMind v5.2.1",
+    "published_at": "2026-12-29T15:52:45Z",
+    "html_url": "https://github.com/matpb/cortexmind.net/releases/tag/v5.2.1",
+    "body": "## CortexMind 5.2.1\n\n**Find what happened recently.** When your AI looks for memories from a given period, such as the last week, it now brings back more of what is there, and faster.\n\n**Lighter on your Mac.** CortexMind gives back all the memory it uses as soon as it closes, however it is closed.\n\n**Smoother updates on Mac.** Each update package is verified with Apple's own signature check before it is published.\n\nFull changelog: https://cortexmind.net/changelog\n\nSigned updater artifacts are attached. CortexMind offers the update the next time it starts.\n",
+    "prerelease": false
+  },
+  {
     "tag_name": "v5.2.0",
     "name": "CortexMind v5.2.0",
     "published_at": "2026-12-22T19:53:30Z",
